@@ -1,5 +1,53 @@
 document.addEventListener('DOMContentLoaded', function() {
 
+    // Cycle through the available photos, leaving ololade.jpeg out of the background.
+    const heroSlides = document.querySelectorAll('.hero-slide');
+    const heroPhotos = [
+        'img/pic 1.jpeg',
+        'img/pic 2.jpeg',
+        'img/pic 3.jpeg',
+        'img/pic 4.jpeg'
+    ];
+    if (heroSlides.length === 2) {
+        let currentSlide = 0;
+        let nextPhoto = 2;
+
+        window.setInterval(() => {
+            const incomingSlide = 1 - currentSlide;
+            const preloadedPhoto = new Image();
+            preloadedPhoto.onload = () => {
+                heroSlides[incomingSlide].src = preloadedPhoto.src;
+                heroSlides[incomingSlide].classList.add('is-active');
+                heroSlides[currentSlide].classList.remove('is-active');
+                currentSlide = incomingSlide;
+                nextPhoto = (nextPhoto + 1) % heroPhotos.length;
+            };
+            preloadedPhoto.src = heroPhotos[nextPhoto];
+        }, 5000);
+    }
+
+    // Use available portraits wherever placeholder image files are missing.
+    const fallbackPhotos = [
+        'img/pic 1.jpeg',
+        'img/pic 2.jpeg',
+        'img/pic 3.jpeg',
+        'img/pic 4.jpeg'
+    ];
+    document.querySelectorAll('img').forEach((image, index) => {
+        const useFallback = function () {
+            image.removeEventListener('error', useFallback);
+            const fallback = fallbackPhotos[index % fallbackPhotos.length];
+            image.src = fallback;
+            if (image.closest('a')) {
+                image.closest('a').href = fallback;
+            }
+        };
+        image.addEventListener('error', useFallback);
+        if (image.complete && image.naturalWidth === 0) {
+            useFallback();
+        }
+    });
+
     // --- Birthday Countdown ---
     const countdownElement = document.getElementById('countdown');
 

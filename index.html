@@ -31,17 +31,16 @@
 
   <!-- Section 1: Hero Welcome -->
   <header class="h-screen relative flex items-center justify-center text-white overflow-hidden">
-    <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover z-[-1]">
-      <source src="img/sa.mp4" type="video/mp4">
-      Your browser does not support the video tag.
-    </video>
+    <div class="hero-slideshow" aria-hidden="true">
+      <img class="hero-slide is-active" src="img/pic 1.jpeg" alt="">
+      <img class="hero-slide" src="img/pic 2.jpeg" alt="">
+    </div>
 
-    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+    <div class="hero-overlay absolute inset-0"></div>
 
     <div class="text-center z-10 p-4" data-aos="fade-in" data-aos-duration="1500">
-      <h1 class="text-5xl md:text-7xl font-anime drop-shadow-lg">Happy Birthday, Bro Razaq!</h1>
-      <p class="mt-4 text-xl font-semibold">Celebrating a wonderful journey of...[in background you can add video or
-        photos of your loved one]</p>
+      <h1 class="text-5xl md:text-7xl font-anime drop-shadow-lg">Happy Birthday, 001!</h1>
+      <p class="mt-4 text-xl font-semibold">Celebrating a wonderful journey of life</p>
       <div id="countdown" class="mt-6 text-2xl font-semibold tracking-widest leading-relaxed"></div>
     </div>
   </header>
@@ -54,7 +53,7 @@
       <h2 class="text-4xl md:text-5xl font-anime text-sakura mb-8 drop-shadow-sm">A Special Message For You</h2>
       <div class="text-left text-lg leading-relaxed space-y-4 bg-white p-8 rounded-lg shadow-lg">
         <!-- TODO: Write your personal letter here -->
-        <p>Hey AbdulRazaq,</p>
+        <p>Our Dear Brother</p>
         <p>Wish you a very Happy Birthday AbdulRazaq! May god fulfil all your wishes, you have an
           endless supply of happy days and your dreams turns into reality, A life surrounded with pets and life that
           will become a manga </p>
@@ -72,15 +71,15 @@
       <h2 class="text-4xl md:text-5xl font-anime text-center mb-12" data-aos="fade-up">Family and Friends</h2>
       <div class="space-y-16">
         <!-- Timeline Item 1 -->
-        <div class="flex flex-col md:flex-row items-center gap-8" data-aos="fade-right">
+        <div class="flex flex-row items-start md:items-center gap-3 md:gap-8" data-aos="fade-right">
           <!-- TODO: Replace with your photo -->
           <img src="././img/ololade.jpeg" alt="Add photo 1"
-            class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+            class="w-1/2 h-80 md:h-96 object-cover rounded-lg shadow-xl border-4 border-white">
           <!--replce img1.png with name of your img-->
-          <div class="text-center md:text-left">
+          <div class="flex-1 min-w-0 text-left">
             <!-- TODO: Customize the date and story -->
             <h3 class="text-2xl font-anime text-sakura">Ololade</h3>
-            <p class="mt-2 text-lg">Words can not explain how important you are in my life, i want to say a big thank
+            <p class="mt-2 text-sm leading-6 md:text-[18px]">Words can not explain how important you are in my life, i want to say a big thank
               thank you for everything you've done, all your sacrifices just to make sure everyone is fine, you have
               stood by this family for so long playing the role of a father even though youre a son, you a strong pillar
               that has held this family together and today i pray Almighty Allah continue to guide, bless you and
@@ -90,40 +89,40 @@
           </div>
         </div>
         <!-- Timeline Item 2 -->
-        <div class="flex flex-col md:flex-row-reverse items-center gap-8" data-aos="fade-left">
+        <div class="flex flex-row-reverse items-start md:items-center gap-3 md:gap-8" data-aos="fade-left">
           <!-- TODO: Replace with your photo -->
-          <img src="img/img2.png" alt="Add photo 2" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
-          <div class="text-center md:text-right">
+          <img src="img/img2.png" alt="Add photo 2" class="w-1/2 h-80 md:h-96 object-cover rounded-lg shadow-xl border-4 border-white">
+          <div class="flex-1 min-w-0 text-right">
             <!-- TODO: Customize the date and story -->
             <h3 class="text-2xl font-anime text-sakura">Minah</h3>
-            <p class="mt-2 text-lg">Message 2</p>
+            <p class="mt-2 text-sm leading-6 md:text-[18px]">Message 2</p>
             <br>
           </div>
         </div>
         <!-- Timeline Item 3 (NEW) -->
-        <div class="flex flex-col md:flex-row items-center gap-8" data-aos="fade-right">
-          <img src="img/img3.png" alt="Add photo 3" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
-          <div class="text-center md:text-left">
+        <div class="flex flex-row items-start md:items-center gap-3 md:gap-8" data-aos="fade-right">
+          <img src="img/img3.png" alt="Add photo 3" class="w-1/2 h-80 md:h-96 object-cover rounded-lg shadow-xl border-4 border-white">
+          <div class="flex-1 min-w-0 text-left">
             <h3 class="text-2xl font-anime text-sakura">Sulaimon</h3>
-            <p class="mt-2 text-lg">Message3</p>
+            <p class="mt-2 text-sm leading-6 md:text-[18px]">Message3</p>
             <br>
           </div>
         </div>
         <!-- Timeline Item 4 (NEW) -->
-        <div class="flex flex-col md:flex-row-reverse items-center gap-8" data-aos="fade-left">
-          <img src="img/img4.png" alt="Add photo4" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
-          <div class="text-center md:text-right">
+        <div class="flex flex-row-reverse items-start md:items-center gap-3 md:gap-8" data-aos="fade-left">
+          <img src="img/img4.png" alt="Add photo4" class="w-1/2 h-80 md:h-96 object-cover rounded-lg shadow-xl border-4 border-white">
+          <div class="flex-1 min-w-0 text-right">
             <h3 class="text-2xl font-anime text-sakura">Balkis</h3>
-            <p class="mt-2 text-lg">Message 4</p>
+            <p class="mt-2 text-sm leading-6 md:text-[18px]">Message 4</p>
             <br>
           </div>
         </div>
         <!-- Timeline Item 5 (NEW) -->
-        <div class="flex flex-col md:flex-row items-center gap-8" data-aos="fade-right">
-          <img src="img/img3.png" alt="Add photo 3" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
-          <div class="text-center md:text-left">
+        <div class="flex flex-row items-start md:items-center gap-3 md:gap-8" data-aos="fade-right">
+          <img src="img/img3.png" alt="Add photo 3" class="w-1/2 h-80 md:h-96 object-cover rounded-lg shadow-xl border-4 border-white">
+          <div class="flex-1 min-w-0 text-left">
             <h3 class="text-2xl font-anime text-sakura">Rashidat</h3>
-            <p class="mt-2 text-lg">Message3</p>
+            <p class="mt-2 text-sm leading-6 md:text-[18px]">Message3</p>
             <br>
           </div>
         </div>
@@ -217,65 +216,63 @@
     <section class="my-16 md:my-24">
       <h2 class="text-4xl md:text-5xl font-anime text-center mb-12" data-aos="fade-up">The Y.V.A. Collection</h2>
       <p class="text-center text-lg -mt-8 mb-12">(Your Very-own Adventures)</p>
-      <div id="lightgallery" class="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <a href="img/1.png" data-aos="zoom-in" class="block w-full h-48 md:h-64">
+      <div id="lightgallery" class="flex flex-nowrap gap-4 overflow-x-auto scroll-smooth scrollbar-hide">
+        <a href="img/1.png" data-aos="zoom-in" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/1.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 1">
         </a>
-        <a href="img/2.png" data-aos="zoom-in" data-aos-delay="100" class="block w-full h-48 md:h-64">
+        <a href="img/2.png" data-aos="zoom-in" data-aos-delay="100" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/2.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 2">
         </a>
-        <a href="img/3.png" data-aos="zoom-in" data-aos-delay="200" class="block w-full h-48 md:h-64">
+        <a href="img/3.png" data-aos="zoom-in" data-aos-delay="200" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/3.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 3">
         </a>
-        <a href="img/4.png" data-aos="zoom-in" data-aos-delay="300" class="block w-full h-48 md:h-64">
+        <a href="img/4.png" data-aos="zoom-in" data-aos-delay="300" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/4.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 4">
         </a>
-        <!-- Second Row of Photos -->
-        <a href="img/5.png" data-aos="zoom-in" data-aos-delay="400" class="block w-full h-48 md:h-64">
+        <a href="img/5.png" data-aos="zoom-in" data-aos-delay="400" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/5.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 5">
         </a>
-        <a href="img/6.png" data-aos="zoom-in" data-aos-delay="500" class="block w-full h-48 md:h-64">
+        <a href="img/6.png" data-aos="zoom-in" data-aos-delay="500" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/6.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 6">
         </a>
-        <a href="img/7.png" data-aos="zoom-in" data-aos-delay="600" class="block w-full h-48 md:h-64">
+        <a href="img/7.png" data-aos="zoom-in" data-aos-delay="600" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/7.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 7">
         </a>
-        <a href="img/8.png" data-aos="zoom-in" data-aos-delay="700" class="block w-full h-48 md:h-64">
+        <a href="img/8.png" data-aos="zoom-in" data-aos-delay="700" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/8.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 8">
         </a>
-        <!-- Third Row of Photos -->
-        <a href="img/9.png" data-aos="zoom-in" data-aos-delay="800" class="block w-full h-48 md:h-64">
+        <a href="img/9.png" data-aos="zoom-in" data-aos-delay="800" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/9.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 9">
         </a>
-        <a href="img/10.png" data-aos="zoom-in" data-aos-delay="900" class="block w-full h-48 md:h-64">
+        <a href="img/10.png" data-aos="zoom-in" data-aos-delay="900" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/10.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 10">
         </a>
-        <a href="img/11.png" data-aos="zoom-in" data-aos-delay="1000" class="block w-full h-48 md:h-64">
+        <a href="img/11.png" data-aos="zoom-in" data-aos-delay="1000" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/11.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 11">
         </a>
-        <a href="img/12.png" data-aos="zoom-in" data-aos-delay="1100" class="block w-full h-48 md:h-64">
+        <a href="img/12.png" data-aos="zoom-in" data-aos-delay="1100" class="block flex-none w-10/12 sm:w-1/2 md:w-1/4 h-48 md:h-64">
           <img src="img/12.png"
             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white"
             alt="Memory 12">
@@ -286,7 +283,7 @@
     <!-- Section 6: Finale -->
     <section class="my-16 md:my-24" data-aos="fade-up">
       <h2 class="text-4xl md:text-5xl font-anime text-center mb-4">Happy Birthday AbdulRazaq</h2>
-      <div class="max-w-4xl mx-auto rounded-lg shadow-2xl overflow-hidden bg-navy">
+      <div class="max-w-4xl mx-auto rounded-lg shadow-2xl overflow-hidden bg-navy"></div>
     </section>
 
   </main>
