@@ -98,19 +98,29 @@ document.addEventListener('DOMContentLoaded', function() {
         once: true,
     });
 
-    // --- Initialize LightGallery ---
-    lightGallery(document.getElementById('lightgallery'), {
-        speed: 500,
-        download: false
-    });
-
     // --- Hall of Fame Scroller ---
-    const scroller = document.getElementById('hall-of-fame-scroller');
-    const scrollLeftBtn = document.getElementById('scroll-left-btn');
-    const scrollRightBtn = document.getElementById('scroll-right-btn');
-    if (scroller && scrollLeftBtn && scrollRightBtn) {
-        const card = scroller.querySelector('.snap-center');
+    const hallScroller = document.getElementById('hall-of-fame-scroller');
+    const hallScrollLeftBtn = document.getElementById('scroll-left-btn');
+    const hallScrollRightBtn = document.getElementById('scroll-right-btn');
+    if (hallScroller && hallScrollLeftBtn && hallScrollRightBtn) {
+        const card = hallScroller.querySelector('.snap-center');
         const cardWidth = card.offsetWidth + parseInt(getComputedStyle(card.parentElement).gap);
+
+        hallScrollRightBtn.addEventListener('click', () => {
+            hallScroller.scrollBy({ left: cardWidth, behavior: 'smooth' });
+        });
+        hallScrollLeftBtn.addEventListener('click', () => {
+            hallScroller.scrollBy({ left: -cardWidth, behavior: 'smooth' });
+        });
+    }
+
+    // --- Gallery Scroller ---
+    const scroller = document.getElementById('lightgallery');
+    const scrollLeftBtn = document.getElementById('gallery-scroll-left-btn');
+    const scrollRightBtn = document.getElementById('gallery-scroll-right-btn');
+    if (scroller && scrollLeftBtn && scrollRightBtn) {
+        const card = scroller.querySelector('[data-scroll-card]');
+        const cardWidth = card.offsetWidth + parseInt(getComputedStyle(scroller).gap);
 
         scrollRightBtn.addEventListener('click', () => {
             scroller.scrollBy({ left: cardWidth, behavior: 'smooth' });
