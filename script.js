@@ -1,23 +1,25 @@
 document.addEventListener('DOMContentLoaded', function() {
 
-    const timelineVideo = document.querySelector('.timeline-video');
+    const timelineVideos = document.querySelectorAll('.timeline-video');
     const AudioContextConstructor = window.AudioContext;
-    if (timelineVideo && AudioContextConstructor) {
-        let audioContext;
-        timelineVideo.addEventListener('play', () => {
-            if (!audioContext) {
-                audioContext = new AudioContextConstructor();
-                const source = audioContext.createMediaElementSource(timelineVideo);
-                const gain = audioContext.createGain();
-                gain.gain.value = 2;
-                source.connect(gain);
-                gain.connect(audioContext.destination);
-            }
-            if (audioContext.state === 'suspended') {
-                audioContext.resume().catch((error) => {
-                    console.error('Unable to enable boosted audio for the timeline video.', error);
-                });
-            }
+    if (AudioContextConstructor) {
+        timelineVideos.forEach((timelineVideo) => {
+            let audioContext;
+            timelineVideo.addEventListener('play', () => {
+                if (!audioContext) {
+                    audioContext = new AudioContextConstructor();
+                    const source = audioContext.createMediaElementSource(timelineVideo);
+                    const gain = audioContext.createGain();
+                    gain.gain.value = 2;
+                    source.connect(gain);
+                    gain.connect(audioContext.destination);
+                }
+                if (audioContext.state === 'suspended') {
+                    audioContext.resume().catch((error) => {
+                        console.error('Unable to enable boosted audio for the timeline video.', error);
+                    });
+                }
+            });
         });
     }
 
