@@ -174,17 +174,17 @@ document.addEventListener('DOMContentLoaded', function() {
             this.h = 20 + Math.random() * 10;
             this.opacity = this.w / 40;
             this.flip = Math.random();
-            this.xSpeed = 1 + Math.random() * 1.5;
-            this.ySpeed = 0.7 + Math.random() * 0.7;
-            this.flipSpeed = Math.random() * 0.02;
+            this.xSpeed = 0.8 + Math.random() * 1.2;
+            this.ySpeed = 0.55 + Math.random() * 0.55;
+            this.flipSpeed = Math.random() * 0.015;
         }
 
         Petal.prototype.draw = function() {
             if (this.y > canvas.height || this.x > canvas.width) {
                 this.x = -this.w;
                 this.y = Math.random() * canvas.height * 2 - canvas.height;
-                this.xSpeed = 1 + Math.random() * 1.5;
-                this.ySpeed = 0.7 + Math.random() * 0.7;
+                this.xSpeed = 0.8 + Math.random() * 1.2;
+                this.ySpeed = 0.55 + Math.random() * 0.55;
                 this.flip = Math.random();
             }
             ctx.globalAlpha = this.opacity;
